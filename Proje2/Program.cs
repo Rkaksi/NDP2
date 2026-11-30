@@ -1,6 +1,6 @@
 Kuyruk kuyruk = new Kuyruk();
-kuyruk.KuyrugaGir("Ada");
-kuyruk.KuyrugaGir("Deniz");
+kuyruk.KuyrugaGir("Ayşe");
+kuyruk.KuyrugaGir("Ahmet");
 kuyruk.KuyrugaGir("Ece");
 
 Console.WriteLine($"Eleman sayısı: {kuyruk.ElemanSayisi}");
