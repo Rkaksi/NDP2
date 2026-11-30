@@ -1,9 +1,9 @@
 using System.Collections;
 
 SiraliListe liste = new SiraliListe();
-liste.Ekle(30, "Mart");
-liste.Ekle(10, "Ocak");
-liste.Ekle(20, "Şubat");
+liste.Ekle(30, "nisan");
+liste.Ekle(10, "mayıs");
+liste.Ekle(20, "şubat");
 
 Console.WriteLine($"Eleman sayısı: {liste.ElemanSayisi}");
 Console.WriteLine($"Sıralı anahtarlar: {string.Join(", ", liste.Anahtarlar)}");
