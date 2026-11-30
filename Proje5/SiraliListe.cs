@@ -9,6 +9,7 @@ public class SiraliListe : IEnumerable
     public object[] Anahtarlar => KayitlariDiziyeAl(true);
     public object[] Degerler => KayitlariDiziyeAl(false);
 
+    // Anahtarın negatif olmayan hash kodunu üretir. Sıralama için anahtarlar karşılaştırılır.
     public int HashUret(object anahtar)
     {
         ArgumentNullException.ThrowIfNull(anahtar);
